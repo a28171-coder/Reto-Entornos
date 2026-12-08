@@ -1,0 +1,5 @@
+$kind: http-request
+url: "\thttp://localhost:3000/noticias"
+method: GET
+examples: .resources/GET noticias.resources/examples
+order: 1000

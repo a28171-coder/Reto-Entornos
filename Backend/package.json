@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "lint": "eslint .",
     "start": "node src/app.js",
     "dev": "nodemon src/app.js"
   },
