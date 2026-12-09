@@ -39,6 +39,13 @@ const deportes = [
     ['UFC', 'Noticias de artes marciales mixtas', 'Combate', 'img/ufc.jpg']
 ];
 
+const noticias = [
+    ['Fútbol', 'Barcelona 2-1 City: Raphinha da el liderato en Champions', 'Equipo', 'img/futbol.jpg'],
+    ['Fórmula 1', 'Verstappen gana en Abu Dhabi y cierra la temporada 2026', 'Motor', 'img/f1.jpg'],
+    ['MotoGP', 'Marc Márquez se despide en Valencia; Bezzecchi campeón', 'Motor', 'img/motogp.jpg'],
+    ['UFC', 'UFC 335: Oliveira defiende el BMF ante Diego Lopes', 'Combate', 'img/ufc.jpg']
+];
+
 const insertarDeporte = db.prepare(`
     INSERT OR IGNORE INTO deportes (nombre, descripcion, categoria, imagen)
     VALUES (?, ?, ?, ?)
