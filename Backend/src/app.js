@@ -1,11 +1,13 @@
 const express = require('express');
 const noticiasRoutes = require('./routes/noticias.routes');
+const deportesRoutes = require('./routes/deportes.routes');
 
 const app = express();
 const PORT = 3000;
 
 app.use(express.json());
 app.use('/noticias', noticiasRoutes);
+app.use('/deportes', deportesRoutes);
 
 app.get('/', (req, res) => {
     res.json({

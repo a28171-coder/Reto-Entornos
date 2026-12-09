@@ -1,0 +1,4 @@
+$kind: http-request
+url: "\thttp://localhost:3000/noticias/1"
+method: GET
+order: 4000

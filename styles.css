@@ -309,6 +309,9 @@ section img {
 /* MEDIA QUERIES PARA MOVIL*/
 
 /* REGLAS GLOBALES ANTI-DESCUADRE */
+/* =========================================
+   REGLAS GLOBALES ANTI-DESCUADRE
+   ========================================= */
 * {
   box-sizing: border-box; /* Evita que el padding/border sume ancho extra */
 }
@@ -325,6 +328,9 @@ img, video, iframe {
 }
 
 /* 1. PANTALLAS GRANDES / ESCRITORIO (hasta 1200px) */
+/* =========================================
+   1. PANTALLAS GRANDES / ESCRITORIO (hasta 1200px)
+   ========================================= */
 @media (max-width: 1200px) {
   .container {
     width: 95%;
@@ -334,6 +340,9 @@ img, video, iframe {
 }
 
 /* 2. TABLETS HORIZONTALES Y PORTÁTILES PEQUEÑOS (hasta 992px) */
+/* =========================================
+   2. TABLETS HORIZONTALES Y PORTÁTILES PEQUEÑOS (hasta 992px)
+   ========================================= */
 @media (max-width: 992px) {
   .grid, .row, .flex-container {
     flex-wrap: wrap;
@@ -346,6 +355,9 @@ img, video, iframe {
 }
 
 /* 3. TABLETS VERTICALES (hasta 768px) */
+/* =========================================
+   3. TABLETS VERTICALES (hasta 768px)
+   ========================================= */
 @media (max-width: 768px) {
   /* Apilar columnas en vertical */
   .grid, .row, .flex-container {
@@ -364,6 +376,9 @@ img, video, iframe {
 }
 
 /* 4. MÓVILES ESTÁNDAR (hasta 480px) */
+/* =========================================
+   4. MÓVILES ESTÁNDAR (hasta 480px)
+   ========================================= */
 @media (max-width: 480px) {
   body {
     font-size: 14px;

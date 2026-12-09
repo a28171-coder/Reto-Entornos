@@ -9,16 +9,33 @@ function obtenerPorId(id) {
 }
 
 function crear(deporte) {
-    const sql = db.prepare(`
+    return db.prepare(`
         INSERT INTO deportes (nombre, descripcion, categoria, imagen)
         VALUES (?, ?, ?, ?)
-    `);
-
-    return sql.run(
+    `).run(
         deporte.nombre,
         deporte.descripcion,
         deporte.categoria,
         deporte.imagen
+    );
+}
+
+function actualizar(id, deporte) {
+    return db.prepare(`
+        UPDATE deportes SET
+            nombre = ?,
+            descripcion = ?,
+            categoria = ?,
+            imagen = ?,
+            activo = ?
+        WHERE id = ?
+    `).run(
+        deporte.nombre,
+        deporte.descripcion,
+        deporte.categoria,
+        deporte.imagen,
+        deporte.activo ? 1 : 0,
+        id
     );
 }
 
@@ -30,5 +47,6 @@ module.exports = {
     obtenerTodos,
     obtenerPorId,
     crear,
+    actualizar,
     eliminar
 };
