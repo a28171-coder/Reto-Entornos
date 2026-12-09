@@ -308,6 +308,7 @@ section img {
 
 /* MEDIA QUERIES PARA MOVIL*/
 
+/* REGLAS GLOBALES ANTI-DESCUADRE */
 /* =========================================
    REGLAS GLOBALES ANTI-DESCUADRE
    ========================================= */
@@ -326,6 +327,7 @@ img, video, iframe {
   display: block;
 }
 
+/* 1. PANTALLAS GRANDES / ESCRITORIO (hasta 1200px) */
 /* =========================================
    1. PANTALLAS GRANDES / ESCRITORIO (hasta 1200px)
    ========================================= */
@@ -337,6 +339,7 @@ img, video, iframe {
   }
 }
 
+/* 2. TABLETS HORIZONTALES Y PORTÁTILES PEQUEÑOS (hasta 992px) */
 /* =========================================
    2. TABLETS HORIZONTALES Y PORTÁTILES PEQUEÑOS (hasta 992px)
    ========================================= */
@@ -351,6 +354,7 @@ img, video, iframe {
   }
 }
 
+/* 3. TABLETS VERTICALES (hasta 768px) */
 /* =========================================
    3. TABLETS VERTICALES (hasta 768px)
    ========================================= */
@@ -371,6 +375,7 @@ img, video, iframe {
   }
 }
 
+/* 4. MÓVILES ESTÁNDAR (hasta 480px) */
 /* =========================================
    4. MÓVILES ESTÁNDAR (hasta 480px)
    ========================================= */
