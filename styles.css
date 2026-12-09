@@ -1,0 +1,388 @@
+/* ESTILOS GENERALES, HACE QUE ABARQUEN TODA LA PAGINA */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* HACE QUE EL DESPLAZAMIENTO SEA SUAVE */
+html {
+    scroll-behavior: smooth;
+}
+
+/*HEADER QUE HACE QUE ESTE EN LINEA EL INICIO Y TODOS LOS APARTADOS*/
+/* CABECERA ESTILO PERIÓDICO */
+.cabecera__titulo {
+    background-color: #183153;
+    color: white;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    font-size: 38px;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+header {
+    background-color: #efefef;
+    border-top: 4px solid #2B5B9E;
+    border-bottom: 1px solid #DCE4EE;
+    padding: 10px 20px;
+}
+
+header nav ul {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Rayita vertical en los enlaces */
+header nav ul li {
+    padding: 0 15px;
+    border-right: 1px solid #183153;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #243247;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+header nav ul li a:hover {
+    color: #2B5B9E;
+    text-decoration: underline;
+}
+
+
+/* CONTENIDO PRINCIPAL (FÚTBOL, F1, MOTOGP Y UFC) */
+/* Tarjetas blancas para todos los bloques */
+.titulo-deporte,
+section {
+    max-width: 1100px;
+    margin: 25px auto;
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #DCE4EE;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Cintillo azul para el título principal de cada deporte */
+.titulo-deporte {
+    background-color: #183153;
+    color: white;
+    padding: 12px 20px;
+    font-size: 22px;
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-left: 8px solid #2B5B9E;
+    border-bottom: none;
+    border-radius: 6px;
+}
+
+/* Subtítulos de las noticias y clasificaciones */
+section h2 {
+    color: #183153;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #2B5B9E;
+}
+
+section h3 {
+    color: #2B5B9E;
+    font-size: 17px;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+/* Párrafos y listas */
+section p {
+    line-height: 1.6;
+    color: #243247;
+    margin-bottom: 14px;
+}
+
+section ul {
+    background-color: #F3F6FA;
+    padding: 15px 30px;
+    border-left: 5px solid #2B5B9E;
+    border-radius: 6px;
+}
+
+section ul li {
+    margin-bottom: 8px;
+}
+
+/* Imágenes */
+section img {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+    border: 1px solid #DCE4EE;
+}
+
+/* --- FÓRMULA 1 (Diseño en 2 columnas con Grid) --- */
+.f1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.f1 .titulo-deporte {
+    grid-column: 1 / -1;
+    margin-top: 0;
+}
+
+.f1 section {
+    margin: 0;
+    background-color: #F3F6FA;
+    box-shadow: none;
+}
+
+/* --- MOTOGP Y UFC (Detalles propios de sección) --- */
+.motogp,
+.ufc {
+    border-top: 5px solid #183153;
+}
+
+/* --- FÚTBOL: Bloque de últimos resultados --- */
+.resultados {
+    background-color: #F3F6FA;
+    border: 1px solid #DCE4EE;
+    border-left: 6px solid #183153;
+    border-radius: 6px;
+    padding: 15px 20px;
+}
+
+.resultados p {
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+.resultados strong {
+    background-color: #2B5B9E;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin: 0 5px;
+}
+
+/* --- TABLAS (Fútbol, F1, MotoGP y UFC) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background-color: white;
+}
+
+th {
+    background-color: #183153;
+    color: white;
+    text-align: left;
+    padding: 10px 12px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #DCE4EE;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background-color: #F3F6FA;
+}
+
+/* Imágenes adaptadas en proporción a cada sección */
+section img {
+    width: 100%;
+    max-width: 720px;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+    border: 1px solid #DCE4EE;
+}
+
+/* Ajuste específico para la columna estrecha de F1 */
+.f1 section img {
+    max-width: 100%;
+    height: 220px;
+}
+
+.f1 .noticia-principal img {
+    height: 360px;
+}
+
+
+/*FORMATO FOOTER*/
+.footer {
+    width: 100%;
+    margin-top: 40px;
+}
+
+/* Parte superior del footer */
+.footer-superior {
+    background-color: #183153;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-superior p {
+    font-size: 13px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.footer-superior h2 {
+    font-size: 30px;
+    font-style: italic;
+    color: white;
+    border-left: 8px solid #2B5B9E;
+    border-right: 8px solid #2B5B9E;
+    padding: 5px 15px;
+    margin: 0;
+}
+
+.footer-superior h2 span {
+    color: #7FB3FF;
+}
+
+/* Parte inferior del footer */
+.footer-inferior {
+    background-color: #efefef;
+    color: #243247;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #DCE4EE;
+}
+
+.footer-inferior nav {
+    margin-bottom: 15px;
+}
+
+.footer-inferior a {
+    color: #243247;
+    text-decoration: none;
+    margin: 0 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.footer-inferior a:hover {/*//:hover es una pseudoclase que se activa cuando pasas el cursor del ratón por encima de un elemento (sin hacer clic)*/
+    color: #2B5B9E;
+    text-decoration: underline;
+}
+
+.footer-inferior p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* MEDIA QUERIES PARA MOVIL*/
+
+/* =========================================
+   REGLAS GLOBALES ANTI-DESCUADRE
+   ========================================= */
+* {
+  box-sizing: border-box; /* Evita que el padding/border sume ancho extra */
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden; /* Evita el scroll horizontal indeseado */
+}
+
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =========================================
+   1. PANTALLAS GRANDES / ESCRITORIO (hasta 1200px)
+   ========================================= */
+@media (max-width: 1200px) {
+  .container {
+    width: 95%;
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+}
+
+/* =========================================
+   2. TABLETS HORIZONTALES Y PORTÁTILES PEQUEÑOS (hasta 992px)
+   ========================================= */
+@media (max-width: 992px) {
+  .grid, .row, .flex-container {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .columna-lateral, .sidebar {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   3. TABLETS VERTICALES (hasta 768px)
+   ========================================= */
+@media (max-width: 768px) {
+  /* Apilar columnas en vertical */
+  .grid, .row, .flex-container {
+    flex-direction: column;
+  }
+
+  /* Ajustar textos grandes */
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+
+  /* Menús de navegación */
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* =========================================
+   4. MÓVILES ESTÁNDAR (hasta 480px)
+   ========================================= */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  h1 { font-size: 1.6rem; }
+  
+  button, .btn {
+    width: 100%; /* Botones a ancho completo para facilitar el toque */
+  }
+}

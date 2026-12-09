@@ -1,0 +1,56 @@
+# SportZone - Colección de Postman
+## Descripción
+Colección de Postman para probar las peticiones de la API REST de SportZone.
+Permite realizar operaciones CRUD y pruebas de control de errores sobre los recursos de noticias y deportes.
+
+## Instalación en un ordenador nuevo
+1. Instalar Node.js.
+2. Descargar el repositorio de GitHub.
+3. Abrir una terminal dentro de la carpeta `backend`.
+4. Instalar las dependencias:
+`npm install`
+5. Iniciar el servidor:
+`npm start`
+6. Abrir en el navegador:
+http://localhost:3000
+La base de datos SQLite y las tablas se crean automáticamente al iniciar el servidor si todavía no existen.
+
+## Importación en Postman
+1. Abrir Postman.
+2. Hacer clic en **Import** en la esquina superior izquierda.
+3. Seleccionar el archivo `SportZone_API.postman_collection.json`.
+
+## Estructura de la colección
+### Noticias
+| Petición | Método | Ruta | Función |
+|---|---|---|---|
+| GET noticias | GET | /noticias | Obtener todas las noticias |
+| GET noticias1 | GET | /noticias/:id | Obtener una noticia por ID |
+| POST noticias | POST | /noticias | Crear una nueva noticia |
+| PUT noticias 1 | PUT | /noticias/:id | Actualizar una noticia existente |
+| DELETE noticias 1 | DELETE | /noticias/:id | Eliminar una noticia por ID |
+| GET noticias Error | GET | /noticias/:id | Comprobar error al buscar una noticia inexistente |
+
+### Deportes
+| Petición | Método | Ruta | Función |
+|---|---|---|---|
+| GET deportes | GET | /deportes | Obtener todos los deportes |
+| GET deportes 1 | GET | /deportes/:id | Obtener un deporte por ID |
+| POST deportes | POST | /deportes | Crear un nuevo deporte |
+| PUT deportes1 | PUT | /deportes/:id | Actualizar un deporte existente |
+| DELETE deportes 1 | DELETE | /deportes/:id | Eliminar un deporte por ID |
+| GET deportes Error | GET | /deportes/:id | Comprobar error al buscar un deporte inexistente |
+
+## Orden de pruebas recomendado
+1. Ejecutar las peticiones **POST** enviando los datos en formato JSON en el Body.
+2. Comprobar los registros creados mediante las peticiones **GET**.
+3. Modificar datos utilizando **PUT**.
+4. Validar las respuestas de error con **GET Error**.
+5. Eliminar los datos de prueba con **DELETE**.
+
+
+
+
+
+
+
